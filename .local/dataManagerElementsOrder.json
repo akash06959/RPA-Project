@@ -1,0 +1,43 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "CustomerData&Flowchart_1",
+        "filter_data&Flowchart_1",
+        "details&Flowchart_1",
+        "E_mail&Flowchart_1",
+        "Exp_date&Flowchart_1",
+        "Name&Flowchart_1",
+        "index&Flowchart_1",
+        "final_data&Flowchart_1",
+        "Counter&Flowchart_1",
+        "Iterations&Flowchart_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main(Autosaved).xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "filtered_data&Flowchart_1",
+        "dist&Flowchart_1",
+        "CustomerData&Flowchart_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}
